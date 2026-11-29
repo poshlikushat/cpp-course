@@ -50,8 +50,13 @@ const PRESENTATIONS = [
     url: "assets/presentations/day09.pdf"
   },
   {
-    day: 9,
+    day: 10,
     title: "День 10: Введение в ООП",
     url: "assets/presentations/day10.pdf"
+  },
+  {
+    day: 11,
+    title: "День 11: ООП. Инициализация",
+    url: "assets/presentations/day11.pdf"
   }
 ];
