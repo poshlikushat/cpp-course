@@ -61,6 +61,7 @@ const PRESENTATIONS = [
   },
   {
     day: 12,
-    title: "День 12: Перегрузка функции. lvalue & rvalue"
+    title: "День 12: Перегрузка функции. lvalue & rvalue",
+    url: "assets/presentations/day11.pdf"
   }
 ];
